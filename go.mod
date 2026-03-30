@@ -17,7 +17,7 @@ require (
 	go.etcd.io/etcd/client/v3 v3.5.11
 	go.uber.org/automaxprocs v1.5.3
 	golang.org/x/net v0.20.0
-	google.golang.org/protobuf v1.32.0
+	google.golang.org/protobuf v1.33.0
 	gorm.io/gorm v1.25.6
 )
 
